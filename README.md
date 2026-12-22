@@ -496,11 +496,13 @@ We evaluate MemoBrain on challenging long-horizon reasoning benchmarks. Results 
   </tr>
   <tr>
     <td>&nbsp;&nbsp;&nbsp;w/ DeepResearch-30B-A3B</td>
-    <td><b>82.1</b></td><td><b>69.2</b></td><td><b>58.3</b></td><td><b>74.5</b></td>
+    <td><b>82.1</b></td><td><b>69.2</b></td><td><b>58.3</b></td><td><b>72.8</b></td>
     <td><b>73.1</b></td><td><b>72.1</b></td><td><b>64.2</b></td><td><b>69.6</b></td>
   </tr>
 </tbody>
 </table>
+
+> **Correction (Dec 2026):** the GAIA average for MemoBrain-8B w/ DeepResearch-30B-A3B was previously listed as 74.5. It is now 72.8, recomputed from the per-level scores in the table (39/52/12 questions for L1/L2/L3).
 
 **Key Findings:**
 - MemoBrain-8B achieves **state-of-the-art** performance when integrated with strong base agents
